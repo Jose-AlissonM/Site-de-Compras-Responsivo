@@ -59,7 +59,7 @@ main{
     margin: 8px;
 }
 /*  Modelo Desktop first utilizando media querie */
-@media (max-width: 999px){
+@media (max-width: 768px){
     body{
         overflow-x: hidden;
     }
